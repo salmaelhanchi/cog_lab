@@ -44,5 +44,4 @@ The project is structured in a modular and reproducible format:
 *   **Experiment Tracking:** All experimental runs, including hyperparameters, learning curves, and final accuracy, are logged using **MLflow**. The results can be viewed and compared by running `mlflow ui` from the project's root directory.
 
 ## Next step
-
-Analyze LSTM hidden state time series , and compute time integration 
+Investigate teh results further
